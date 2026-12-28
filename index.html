@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Citrico for Windows</title>
+<meta name="description" content="Citrico is a free AI chat app that runs on your own Windows PC. Download the installer.">
+<meta property="og:title" content="Citrico for Windows">
+<meta property="og:description" content="A free AI chat app that runs on your own PC.">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12110b);--ink:light-dark(#1d1a10,#f2efe3);--soft:light-dark(#fbf6dc,#1f1d12);--line:light-dark(#e6e1cc,#343020);--mute:light-dark(#6b6550,#a9a38c);--green:light-dark(#347a08,#8bd346)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,18px,calc((100vw - 1160px)/2))}
+h1,h2,h3{font-family:Fredoka,Figtree,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,64px)}h2{font-size:clamp(30px,3.8vw,44px)}h3{font-size:21px;font-weight:600}
+p{margin:0;max-width:62ch}a{color:var(--green);text-underline-offset:3px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:8px}
+img,video{display:block;max-width:100%;height:auto}
+
+#top{background:#ffd60a;color:#231c00;position:relative;overflow:hidden;padding-block:22px 0}
+#top>*{position:relative}
+#top .slice{position:absolute;width:min(900px,120vw);right:-220px;top:90px;opacity:.55}
+nav{display:flex;align-items:center;gap:10px;font:700 26px Fredoka,Figtree,sans-serif}
+nav svg{width:38px;height:38px}
+nav a{margin-left:auto;font:600 16px Figtree,sans-serif;color:inherit;padding:10px 0}
+.lead{padding-block:clamp(36px,6vw,76px) clamp(32px,4vw,52px);display:grid;gap:20px}
+.lead h1{max-width:13ch}.lead p{font-size:20px;max-width:44ch}
+.get{display:inline-flex;align-items:center;gap:12px;justify-self:start;background:#231c00;color:#ffd60a;font:600 20px Fredoka,Figtree,sans-serif;text-decoration:none;padding:16px 28px;border-radius:999px}
+.get:hover{background:#3d3208}
+.get svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.lead .fine{font-size:16px}
+.app{border-radius:18px 18px 0 0;box-shadow:0 0 0 1px #0002,0 -2px 50px #7a5c0040;width:100%;aspect-ratio:1800/1000;object-fit:cover;object-position:top}
+
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:32px 44px;margin-top:40px}
+.feats h3{margin-bottom:6px}
+.soft{background:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,5vw,72px);align-items:center}
+.two p{margin-top:14px}.two video{width:100%;border-radius:18px}
+ol{list-style:none;counter-reset:s;margin:40px 0 0;padding:0;display:grid;gap:26px}
+ol li{counter-increment:s;display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:18px}
+ol li::before{content:counter(s);grid-row:span 2;width:46px;height:46px;border-radius:50%;background:#ffd60a;color:#231c00;display:grid;place-items:center;font:700 21px Fredoka,Figtree,sans-serif}
+dl{margin:28px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 28px}
+dt,dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}dt{font-weight:700}
+.need{align-items:start}
+code{overflow-wrap:anywhere;font-size:14px}
+.small{font-size:16px}.small p{max-width:75ch;margin-top:14px}.small ul{padding-left:1.2em;margin:18px 0 0;display:grid;gap:8px;max-width:80ch}
+footer{background:#ffd60a;color:#231c00;padding-block:clamp(40px,5vw,64px)!important;display:flex;flex-wrap:wrap;gap:22px 32px;align-items:center;justify-content:space-between}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.app{aspect-ratio:1/.8;object-position:62% top}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#f59f00"/><circle cx="32" cy="32" r="25.5" fill="#fff4c2"/><circle cx="32" cy="32" r="22.5" fill="#ffd60a"/><g fill="#ffe86b" stroke="#fff4c2" stroke-width="1.6" stroke-linejoin="round"><path id="seg" d="M32 32 L32 11.5 A20.5 20.5 0 0 1 46.5 17.5 Z"/><use href="#seg" transform="rotate(45 32 32)"/><use href="#seg" transform="rotate(90 32 32)"/><use href="#seg" transform="rotate(135 32 32)"/><use href="#seg" transform="rotate(180 32 32)"/><use href="#seg" transform="rotate(225 32 32)"/><use href="#seg" transform="rotate(270 32 32)"/><use href="#seg" transform="rotate(315 32 32)"/></g><circle cx="32" cy="32" r="3" fill="#fff4c2"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+</defs></svg>
+
+<header id="top" class="band">
+  <svg class="slice" viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg>
+  <nav><svg aria-hidden="true"><use href="#logo"/></svg>Citrico<a href="#install">How to install</a></nav>
+  <div class="lead">
+    <h1>An AI chat that runs on your own PC</h1>
+    <p>Citrico comes with its own AI model, Citro-bot 2. It’s free, and there’s no account to make.</p>
+    <a class="get" href="https://github.com/citrico-ai/citrico-ai.github.io/releases/latest/download/Citrico-Setup.exe"><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
+    <p class="fine">Windows 10 or 11, 64-bit. The file is 1.93 GB.</p>
+  </div>
+  <img class="app" src="app.webp" width="1800" height="1140" alt="The Citrico window: past chats on the left, a message box in the middle with Citro-bot 2 Electron selected.">
+</header>
+
+<main>
+<section class="band">
+  <h2>What it can do</h2>
+  <div class="feats">
+    <div><h3>Think for longer</h3><p>Pick Low, Normal, High or Extra high effort. Higher effort is slower and does better on puzzles.</p></div>
+    <div><h3>Look things up</h3><p>It can search the web for facts and link the pages it used. You can turn this off.</p></div>
+    <div><h3>Speak your language</h3><p>Write in Romanian or about 50 other languages. A translator on your PC does the work.</p></div>
+    <div><h3>Play chess</h3><p>Ask about a position or play a game against MangoDock, the built-in chess bot.</p></div>
+    <div><h3>Sound more human</h3><p>Switch the writing style for shorter, more natural replies.</p></div>
+    <div><h3>Keep chats on your PC</h3><p>Chats are saved in your own browser. Only web searches and links you ask it to read leave your PC.</p></div>
+  </div>
+</section>
+
+<section class="band soft"><div class="two">
+  <div><h2>See it in 30 seconds</h2><p>The new layout, the more human writing style and Extra high effort.</p></div>
+  <video controls preload="none" poster="video.jpg" width="1920" height="1080" src="citrico.mp4"></video>
+</div></section>
+
+<section class="band" id="install"><div class="two need">
+  <div>
+    <h2>What you need</h2>
+    <dl>
+      <dt>Windows</dt><dd>10 or 11, 64-bit</dd>
+      <dt>Free space</dt><dd>About 5 GB</dd>
+      <dt>Internet</dt><dd>For setup and web search</dd>
+      <dt>Graphics card</dt><dd>Optional, but replies are slower without one</dd>
+    </dl>
+  </div>
+  <div>
+    <h2>How to install</h2>
+    <ol>
+      <li><h3>Download and open Citrico-Setup.exe</h3><p>You don’t need an administrator password.</p></li>
+      <li><h3>If Windows warns you, check where the file came from</h3><p>Citrico isn’t signed, so Windows may say the publisher is unknown. If you downloaded it from this page and want to go on, choose “More info”, then “Run anyway”.</p></li>
+      <li><h3>Choose if you want the translator</h3><p>Setup downloads it separately (3 GB). Without it, Citrico only works in English.</p></li>
+      <li><h3>Open Citrico from the Start menu</h3><p>A lemon sits next to the clock while it runs. Right-click it to quit.</p></li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="band soft small">
+  <h2>Good to know</h2>
+  <p>Citrico is a hobby project with a small AI model. It gets facts wrong, so check anything important. It has only been tested on one PC so far.</p>
+  <p>When it searches the web, your question or link is sent to Parallel Search (parallel.ai).</p>
+  <p>To check your download, its SHA-256 is <code>3010F8CCBD8B9D1BF4ABC3DE1F9B860578E97D8907FF43F3FE2A18FB299EC3FC</code>.</p>
+  <p>Citrico is free for personal, non-commercial use. It includes other people’s work:</p>
+  <ul>
+    <li>Citro-bot 2 is <a href="https://huggingface.co/Qwen/Qwen3-1.7B">Qwen3-1.7B</a> by Alibaba Cloud, trained further for Citrico (Apache License 2.0).</li>
+    <li><a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> runs the models (MIT License).</li>
+    <li><a href="https://stockfishchess.org">Stockfish</a> is the engine inside MangoDock (GNU GPL v3). Its source code is installed with it.</li>
+    <li>The translator is <a href="https://huggingface.co/hlevring/translategemma-4b-it-GGUF">TranslateGemma 4B</a> by Google (<a href="https://ai.google.dev/gemma/terms">Gemma Terms of Use</a>).</li>
+    <li>Python is included under the PSF License.</li>
+    <li>Citro-bot 2’s extra training used questions from Databricks Dolly 15k (CC BY-SA 3.0) and OpenAssistant OASST1 (Apache 2.0). Its replies were scored by a small model trained on those two sets, Alpaca (CC BY-NC 4.0) and ChemPile (CC BY 4.0).</li>
+  </ul>
+</section>
+</main>
+
+<footer class="band">
+  <h2>Try Citrico</h2>
+  <a class="get" href="https://github.com/citrico-ai/citrico-ai.github.io/releases/latest/download/Citrico-Setup.exe"><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
+</footer>
+</body>
+</html>
