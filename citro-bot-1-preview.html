@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Citro-bot 1 preview</title>
+<meta name="description" content="A small experimental chat model for Windows, for research, learning and trying out.">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#f59f00"/><circle cx="32" cy="32" r="25.5" fill="#fff4c2"/><circle cx="32" cy="32" r="22.5" fill="#ffd60a"/><g fill="#ffe86b" stroke="#fff4c2" stroke-width="1.6" stroke-linejoin="round"><path id="seg" d="M32 32 L32 11.5 A20.5 20.5 0 0 1 46.5 17.5 Z"/><use href="#seg" transform="rotate(45 32 32)"/><use href="#seg" transform="rotate(90 32 32)"/><use href="#seg" transform="rotate(135 32 32)"/><use href="#seg" transform="rotate(180 32 32)"/><use href="#seg" transform="rotate(225 32 32)"/><use href="#seg" transform="rotate(270 32 32)"/><use href="#seg" transform="rotate(315 32 32)"/></g><circle cx="32" cy="32" r="3" fill="#fff4c2"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+</defs></svg>
+
+<header id="top" class="band plain">
+  <svg class="slice" viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg>
+  <nav><a class="home" href="./"><svg aria-hidden="true"><use href="#logo"/></svg>Citrico</a><a href="about">About</a><a href="./">Citrico</a></nav>
+  <div class="lead">
+    <h1><span class="nb">Citro-bot 1</span> preview</h1>
+    <p>A small experimental model in its own app. It runs beside Citrico and often gets facts wrong.</p>
+    <a class="get" href="https://github.com/citrico-ai/citrico-ai.github.io/releases/download/citro-bot-1-preview-0.1.0/Citro-bot-1-preview-Setup.exe"><svg aria-hidden="true"><use href="#down"/></svg>Download the preview</a>
+    <p class="fine">For 64-bit Windows, 47 MB. Not for commercial use.</p>
+  </div>
+</header>
+
+<main>
+<section class="band">
+  <div class="flag"><b>Free, and not for commercial use.</b> It’s for research, learning and trying out. The makers of Alpaca, one of the datasets it learned from, say models trained on it should not be used outside of research. The licence of another dataset, MATH, is disputed, and the terms of a sample of posts from X are unclear. <a href="citro-bot-1-preview-credits">Read the credits and licences</a> before you use it.</div>
+  <div class="feats">
+    <div><h3>Don’t expect much</h3><p>In a test it got the capital of France right, then said water is made of carbon and hydrogen.</p></div>
+    <div><h3>Small</h3><p>Setup is 47 MB and downloads nothing extra. The model runs on your PC.</p></div>
+    <div><h3>English only</h3><p>It has no translator, web search or chess. Those are in <a href="./">Citrico</a>.</p></div>
+  </div>
+</section>
+
+<section class="band soft"><div class="two top2">
+  <h2>What’s different from <span class="nb">Citro-bot 1</span>?</h2>
+  <div class="text">
+    <p style="margin-top:0">It was trained without SAMSum, the chats that <a href="about#citro-bot-1">kept Citro-bot 1 out of the download</a>. About 11,000 new made-up chats, written by Google’s open model Gemma 4, took their place.</p>
+    <p>That solves the SAMSum problem, but not the other licence questions above.</p>
+  </div>
+</div></section>
+
+<section class="band small">
+  <h2>Before you install</h2>
+  <p>You need 64-bit Windows. The installer isn’t signed, so Windows may say the publisher is unknown. It has only been tested on one PC so far.</p>
+  <p>To check your download, its SHA-256 is <code>453F71D391C59253CC2A169C3B0BF8C18B9791E68D8DB9F875C28426D862592D</code>.</p>
+</section>
+</main>
+</body>
+</html>
