@@ -46,6 +46,12 @@ footer{background:#ffd60a;color:#231c00;padding-block:clamp(40px,5vw,64px)!impor
 .bars b{font:700 24px/1 Fredoka,Figtree,sans-serif}
 .bars i{grid-column:1/-1;height:22px;border-radius:999px;background:linear-gradient(#f59f00,#f59f00) 0/var(--v) 100% no-repeat,var(--line)}
 .bars .best i{background-image:linear-gradient(#ffd60a,#ffd60a)}
+.chats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:36px 48px;margin-top:34px}
+.chats>div{display:grid;gap:14px;align-content:start}
+.q,.a p{padding:12px 18px;border-radius:22px;font-size:18px}
+.q{justify-self:end;background:#ffd60a;color:#231c00;border-bottom-right-radius:6px}
+.a{display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;align-items:end}.a svg{width:36px;height:36px}
+.a p{background:var(--bg);border-bottom-left-radius:6px}sup{line-height:0}
 .nb{white-space:nowrap}
 .note{color:var(--mute);font-size:15px;margin-top:22px!important}
 .why{background:#231c00;color:#f7efc8}.why h2{color:#ffd60a}.why a{color:#ffd60a}
