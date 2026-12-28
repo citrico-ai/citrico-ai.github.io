@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Citrico updates</title>
+<meta name="description" content="What's new in Citrico and Citro-bot, starting with Citro-bot 2.1.">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#f59f00"/><circle cx="32" cy="32" r="25.5" fill="#fff4c2"/><circle cx="32" cy="32" r="22.5" fill="#ffd60a"/><g fill="#ffe86b" stroke="#fff4c2" stroke-width="1.6" stroke-linejoin="round"><path id="seg" d="M32 32 L32 11.5 A20.5 20.5 0 0 1 46.5 17.5 Z"/><use href="#seg" transform="rotate(45 32 32)"/><use href="#seg" transform="rotate(90 32 32)"/><use href="#seg" transform="rotate(135 32 32)"/><use href="#seg" transform="rotate(180 32 32)"/><use href="#seg" transform="rotate(225 32 32)"/><use href="#seg" transform="rotate(270 32 32)"/><use href="#seg" transform="rotate(315 32 32)"/></g><circle cx="32" cy="32" r="3" fill="#fff4c2"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+</defs></svg>
+
+<header id="top" class="band plain">
+  <svg class="slice" viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg>
+  <nav><a class="home" href="./"><svg aria-hidden="true"><use href="#logo"/></svg>Citrico</a><a href="about">About</a><a href="./">Download</a></nav>
+  <div class="lead">
+    <h1>Citrico updates</h1>
+    <p>What’s new in Citrico and Citro-bot, and why.</p>
+  </div>
+</header>
+
+<main>
+<section class="band" id="citro-bot-2-1"><div class="two top2">
+  <div class="text">
+    <p class="date">28 December 2026</p>
+    <h2><span class="nb">Citro-bot 2.1</span> follows the conversation</h2>
+    <p>Citro-bot 2 had a problem with short replies. In this chat, “Right now” meant “What’s the weather right now, at this location?” Citro-bot 2 read it as a separate question and explained the words instead.</p>
+    <p>Citro-bot 2.1 uses the chat so far to turn a short reply into a full question. Then it answers that.</p>
+    <p class="soon">It isn’t in the download yet.</p>
+  </div>
+  <div class="chats one"><div>
+    <h3>What Citro-bot 2 did</h3>
+    <p class="q">What’s the weather at this location?</p>
+    <div class="a"><svg aria-hidden="true"><use href="#logo"/></svg><p>It depends on the season.</p></div>
+    <p class="q">Right now.</p>
+    <div class="a"><svg aria-hidden="true"><use href="#logo"/></svg><p>Right now means at the present moment. Today is <em>Monday, 28 December 2026, 15:22</em>.</p></div>
+  </div></div>
+</div></section>
+
+<section class="band soft">
+  <h2>What’s better in 2.1</h2>
+  <div class="feats">
+    <div><h3>Short replies</h3><p>It understood 18 of 20 test chats with short replies. Citro-bot 2 Electron understood 10. It can still miss some.</p></div>
+    <div><h3>Weather</h3><p>Ask about the weather and then say “right now”, and it looks up the current weather and shows its sources.</p></div>
+    <div><h3>Missing places</h3><p>If you ask about the weather without saying where, it asks which town you mean.</p></div>
+  </div>
+</section>
+
+<section class="band">
+  <h2>Earlier updates</h2>
+  <dl class="log">
+    <dt>28 December 2026</dt><dd><h3>Citrico is out</h3><p>The first public version, Citrico 1.0.0 for Windows. <a href="./">Download it</a>.</p></dd>
+    <dt>27 December 2026</dt><dd><h3>A new layout</h3><p>Past chats are on the left, and the model and effort are in the message box.</p></dd>
+    <dt>25 December 2026</dt><dd><h3>Citro-bot 2 Electron</h3><p>Web search, chess with MangoDock, a better translator, and a more human writing style.</p></dd>
+    <dt>24 December 2026</dt><dd><h3>Citro-bot 2</h3><p>A much bigger model, trained with rewards. <a href="about">See how it was made</a>.</p></dd>
+  </dl>
+</section>
+</main>
+
+<footer class="band">
+  <h2>Try Citrico</h2>
+  <a class="get" href="https://github.com/citrico-ai/citrico-ai.github.io/releases/latest/download/Citrico-Setup.exe"><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
+</footer>
+</body>
+</html>
