@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Citrico and Citro-bot</title>
+<meta name="description" content="What Citrico is, how Citro-bot 2 was made, what it gets wrong, and why Citro-bot 1 isn't available.">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#f59f00"/><circle cx="32" cy="32" r="25.5" fill="#fff4c2"/><circle cx="32" cy="32" r="22.5" fill="#ffd60a"/><g fill="#ffe86b" stroke="#fff4c2" stroke-width="1.6" stroke-linejoin="round"><path id="seg" d="M32 32 L32 11.5 A20.5 20.5 0 0 1 46.5 17.5 Z"/><use href="#seg" transform="rotate(45 32 32)"/><use href="#seg" transform="rotate(90 32 32)"/><use href="#seg" transform="rotate(135 32 32)"/><use href="#seg" transform="rotate(180 32 32)"/><use href="#seg" transform="rotate(225 32 32)"/><use href="#seg" transform="rotate(270 32 32)"/><use href="#seg" transform="rotate(315 32 32)"/></g><circle cx="32" cy="32" r="3" fill="#fff4c2"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+</defs></svg>
+
+<header id="top" class="band plain">
+  <svg class="slice" viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg>
+  <nav><a class="home" href="./"><svg aria-hidden="true"><use href="#logo"/></svg>Citrico</a><a href="./">Download</a></nav>
+  <div class="lead">
+    <h1>About Citrico and <span class="nb">Citro-bot</span></h1>
+    <p>Citrico is the app you open and type in. Citro-bot is the AI model inside it that writes the answers.</p>
+  </div>
+</header>
+
+<main>
+<section class="band"><div class="two top2">
+  <div class="text">
+    <h2>How <span class="nb">Citro-bot</span> 2 was made</h2>
+    <p>It started as <a href="https://huggingface.co/Qwen/Qwen3-1.7B">Qwen3-1.7B</a>, a small open model by Alibaba Cloud with 1.7 billion parameters.</p>
+    <p>It was then trained further on one home PC. It gained points for solving logic puzzles and staying on topic, and lost points for wrong answers and repeating itself.</p>
+    <p>After that, it got many more hard puzzles right, and off-topic replies fell from 19% to 2% on 150 questions.</p>
+  </div>
+  <div>
+    <h3>Hard logic puzzles answered correctly</h3>
+    <div class="bars">
+      <div><span>Citro-bot 1</span><b>21%</b><i style="--v:21%"></i></div>
+      <div><span>Qwen3-1.7B, before the extra training</span><b>41%</b><i style="--v:41%"></i></div>
+      <div class="best"><span>Citro-bot 2</span><b>70%</b><i style="--v:70%"></i></div>
+    </div>
+    <p class="note">These are Citrico’s own tests. The last two are from the same 160 puzzles. Citro-bot 1 took a similar test with 240 puzzles. The topic score came from the same scoring model used in training, so it may be a bit generous.</p>
+  </div>
+</div></section>
+
+<section class="band soft">
+  <h2>The versions</h2>
+  <div class="feats">
+    <div><h3>Citro-bot 2 Electron</h3><p>The one Citrico uses unless you change it. It can search the web, play chess with MangoDock and write in a more human style.</p></div>
+    <div><h3>Citro-bot 2</h3><p>The same model without web search, chess or the writing styles. You can pick it in the message box.</p></div>
+    <div><h3>Citro-bot 1</h3><p>The first one, trained from scratch. It isn’t in the download, and the next part explains why.</p></div>
+  </div>
+</section>
+
+<section class="band why" id="citro-bot-1"><div class="two">
+  <h2>Why isn’t <span class="nb">Citro-bot</span> 1 available?</h2>
+  <div class="text">
+    <p style="margin-top:0">Because of a licence. Citro-bot 1 learned partly from <a href="https://huggingface.co/datasets/knkarthick/samsum">SAMSum</a>, a collection of about 16,000 made-up text message chats.</p>
+    <p>SAMSum’s licence, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>, doesn’t allow sharing changed versions of it. It isn’t clear if an AI model trained on it counts as one, so Citro-bot 1 was left out to be safe.</p>
+    <p>You aren’t missing much. It was about 50 times smaller than Citro-bot 2 and got a lot more wrong.</p>
+  </div>
+</div></section>
+
+<section class="band">
+  <h2>What <span class="nb">Citro-bot</span> 2 gets wrong</h2>
+  <div class="feats">
+    <div><h3>Facts</h3><p>It’s a small model, and it can make things up and sound sure about it. Check anything important.</p></div>
+    <div><h3>Seating puzzles</h3><p>It gets only about 10% of “who sits where” puzzles right.</p></div>
+    <div><h3>If-then rules</h3><p>It got worse at these after training, from 100% to 60%, on a small test of 15 puzzles.</p></div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <h2>Try Citrico</h2>
+  <a class="get" href="https://github.com/citrico-ai/citrico-ai.github.io/releases/latest/download/Citrico-Setup.exe"><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
+</footer>
+</body>
+</html>
