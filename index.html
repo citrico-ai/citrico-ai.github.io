@@ -27,7 +27,7 @@
     <p>Citrico comes with its own AI model, Citro-bot 2.1. It’s free, and there’s no account to make.</p>
     <a class="get" href="https://github.com/citrico-ai/citrico-ai.github.io/releases/latest/download/Citrico-Setup.exe"><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
     <p class="fine">Windows 10 or 11, 64-bit. The file is 1.93 GB.</p>
-    <p class="fine">Citro-bot 3 is being tested and isn’t in the download yet. <a href="updates#citro-bot-3">See how it’s going</a>.</p>
+    <p class="fine">New: setup can also add <span class="nb">Citro-bot 3</span>. <a href="updates#citro-bot-3">See what’s different</a>.</p>
   </div>
   <img class="app" src="app.webp" width="1800" height="1140" alt="The Citrico window: past chats on the left, a message box in the middle with Citro-bot 2 Electron selected.">
 </header>
@@ -55,7 +55,7 @@
     <h2>What you need</h2>
     <dl>
       <dt>Windows</dt><dd>10 or 11, 64-bit</dd>
-      <dt>Free space</dt><dd>About 5 GB</dd>
+      <dt>Free space</dt><dd>About 7.5 GB with both optional downloads, besides the installer</dd>
       <dt>Internet</dt><dd>For setup and web search</dd>
       <dt>Graphics card</dt><dd>Optional, but replies are slower without one</dd>
     </dl>
@@ -65,7 +65,7 @@
     <ol>
       <li><h3>Download and open Citrico-Setup.exe</h3><p>You don’t need an administrator password.</p></li>
       <li><h3>If Windows warns you, check where the file came from</h3><p>Citrico isn’t signed, so Windows may say the publisher is unknown. If you downloaded it from this page and want to go on, choose “More info”, then “Run anyway”.</p></li>
-      <li><h3>Choose if you want the translator</h3><p>Setup downloads it separately (3 GB). Without it, Citrico only works in English.</p></li>
+      <li><h3>Choose what else to download</h3><p>Setup can download Citro-bot 3 (2 GB) and the translator (3 GB), and you can turn off either one. Without the translator, Citrico only works in English.</p></li>
       <li><h3>Open Citrico from the Start menu</h3><p>A lemon sits next to the clock while it runs. Right-click it to quit.</p></li>
     </ol>
   </div>
@@ -75,10 +75,11 @@
   <h2>Good to know</h2>
   <p>Citrico is a hobby project with a small AI model. It gets facts wrong, so check anything important. It has only been tested on one PC so far.</p>
   <p>When it searches the web, your question or link is sent to Parallel Search (parallel.ai).</p>
-  <p>To check your download, its SHA-256 is <code>2D3A381073CF4A957147B1393C1FEB22CA8DBDCB0FBC315B27AD18FF8FBD57A4</code>.</p>
+  <p>To check your download, its SHA-256 is <code>485EF8F528D74DDBFABAFB13FFD4167E766FC834385CDF99137E7905D426AF18</code>.</p>
   <p>Citrico is free for personal, non-commercial use. It includes other people’s work:</p>
   <ul>
     <li>Citro-bot 2 is <a href="https://huggingface.co/Qwen/Qwen3-1.7B">Qwen3-1.7B</a> by Alibaba Cloud, trained further for Citrico (Apache License 2.0).</li>
+    <li>Citro-bot 3 is <a href="https://huggingface.co/Qwen/Qwen3.5-2B">Qwen3.5-2B</a> by Alibaba Cloud, set up for Citrico without extra training (Apache License 2.0). Setup downloads it from Ollama’s library.</li>
     <li><a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> runs the models (MIT License).</li>
     <li><a href="https://stockfishchess.org">Stockfish</a> is the engine inside LemonBrain (GNU GPL v3). Its source code is installed with it.</li>
     <li>The translator is <a href="https://huggingface.co/hlevring/translategemma-4b-it-GGUF">TranslateGemma 4B</a> by Google (<a href="https://ai.google.dev/gemma/terms">Gemma Terms of Use</a>).</li>
