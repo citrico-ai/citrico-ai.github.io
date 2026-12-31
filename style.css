@@ -22,7 +22,7 @@ nav a:not(.home){font:600 16px Figtree,sans-serif;color:inherit;padding:10px 0}
 .get{display:inline-flex;align-items:center;gap:12px;justify-self:start;background:#231c00;color:#ffd60a;font:600 20px Fredoka,Figtree,sans-serif;text-decoration:none;padding:16px 28px;border-radius:999px}
 .get:hover{background:#3d3208}
 .get svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.lead .fine{font-size:16px}
+.lead .fine{font-size:16px}.lead .fine a{color:inherit}
 .app{border-radius:18px 18px 0 0;box-shadow:0 0 0 1px #0002,0 -2px 50px #7a5c0040;width:100%;aspect-ratio:1800/1000;object-fit:cover;object-position:top}
 
 .feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:32px 44px;margin-top:40px}
